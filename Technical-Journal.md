@@ -1,6 +1,6 @@
 # Technical Journal
 
-# **September 19, 2019**
+## **September 19, 2019 - Michael Hodge**
 
 ## **Flight**:
 
