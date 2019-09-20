@@ -1,5 +1,7 @@
 # Technical Journal
 
+# **September 19, 2019**
+
 ## **Flight**:
 
 For the flight system, I created a script called PlayerController.cs to handle all of the flight code so we have room to add more features that need direct access to the flight system. The current flight system utilizes quick, simple vector math to calculate direction and rotation on the x and y axes. The z-axis rotation is faked to avoid having to incorporate that into the calculations to keep it simpler while having the same effect at the cost of the designers having to assign a mesh in the player prefab.
